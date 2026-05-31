@@ -1,0 +1,6 @@
+{
+  "name": "Flix Book Streaming",
+  "description": "A high-fidelity book streaming landing page featuring an immersive 3D-perspective hero section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
